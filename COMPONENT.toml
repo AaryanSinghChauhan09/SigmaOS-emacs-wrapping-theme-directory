@@ -14,3 +14,9 @@ depends_on = []
 status = "Implemented"
 test_evidence = "Compiles and passes AAA unit tests"
 next_milestone = "Hardware and runtime integration"
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-emacs-config-directory"
+date = "2026-12-07"
+note = "Generated theme-directory scaffold stub (AssetRegistry placeholder); real Emacs component lives in SigmaOS-emacs-config-directory. Repo archived (reversible via unarchive)."

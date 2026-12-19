@@ -1,6 +1,6 @@
 ---
 name: sigmaos-emacs-wrapping-theme-directory-maintenance
-description: Maintain SigmaOS-emacs-wrapping-theme-directory (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-emacs-wrapping-theme-directory (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-emacs-wrapping-theme-directory Maintenance & Parity Skill

@@ -3,7 +3,7 @@ name = "SigmaOS-emacs-wrapping-theme-directory"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "No GitHub description is set; component scope remains unclassified."
+description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)"
 upstream = []
 
 [contract]

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Emacs wrapping theme directory — theme/asset registry component for SigmaOS.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emacs-wrapping-theme-directory` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

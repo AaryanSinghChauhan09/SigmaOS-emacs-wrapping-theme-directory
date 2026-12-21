@@ -7,7 +7,7 @@ description = "Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-co
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-emacs-wrapping-theme-directory"]
 depends_on = []
 
 [maturity]

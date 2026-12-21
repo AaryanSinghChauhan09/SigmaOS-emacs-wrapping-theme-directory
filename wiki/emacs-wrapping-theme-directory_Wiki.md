@@ -1,6 +1,6 @@
 # SigmaOS-emacs-wrapping-theme-directory Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)
 
 ## Component contract
 

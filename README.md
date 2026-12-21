@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-emacs-config-directory`
+
+Generated theme-directory scaffold stub (AssetRegistry placeholder); real Emacs component lives in SigmaOS-emacs-config-directory. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```

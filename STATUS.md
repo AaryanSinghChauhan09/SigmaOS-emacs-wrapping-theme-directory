@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Emacs wrapping theme directory — theme/asset registry component for SigmaOS.
+- **Description:** Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-emacs-wrapping-theme-directory` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

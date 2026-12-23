@@ -1,7 +1,7 @@
 # SigmaOS-emacs-wrapping-theme-directory
 
 - **Description:** Emacs theme-directory scaffold Consolidated into SigmaOS-emacs-config-directory (stub removal 2026-12-08)
-- **Language:** rust · **Maturity:** Implemented
+- **Language:** rust · **Maturity:** Consolidated
 - **Implementation:** Rust crate — 2 source file(s), ~336 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-emacs-wrapping-theme-directory`
@@ -37,7 +37,7 @@ cargo run --release -- --help
 ## What's next
 
 - Declared next milestone: Hardware and runtime integration
-- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Verify declared maturity against `cargo test` evidence in STATUS.md; close any gap before claiming a higher tier.
 - Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## Build & Test
